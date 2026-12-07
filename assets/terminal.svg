@@ -1,0 +1,107 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="350" viewBox="0 0 850 350">
+
+  <defs>
+    <style>
+      text {
+        font-family: 'Courier New', monospace;
+        font-size: 14px;
+        fill: #80d5c4;
+      }
+
+      .muted { fill: #718e94; }
+      .amber { fill: #ffca8b; }
+      .white { fill: #e3eee9; }
+      .heading { font-size: 22px; font-weight: bold; }
+
+      .line {
+        opacity: 0;
+        animation: reveal 0.3s forwards;
+      }
+
+      .l1 { animation-delay: 0.5s; }
+      .l2 { animation-delay: 1s; }
+      .l3 { animation-delay: 1.5s; }
+      .l4 { animation-delay: 2s; }
+      .l5 { animation-delay: 2.5s; }
+      .l6 { animation-delay: 3s; }
+      .l7 { animation-delay: 3.5s; }
+      .l8 { animation-delay: 4s; }
+
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+
+      @keyframes reveal {
+        to { opacity: 1; }
+      }
+
+      @keyframes blink {
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal background -->
+  <rect x="1" y="1" width="848" height="348"
+        rx="12" fill="#0b151a"
+        stroke="#35575c" stroke-width="2"/>
+
+  <!-- Window title bar -->
+  <path d="M13 2 H837 Q848 2 848 13 V38 H2 V13 Q2 2 13 2"
+        fill="#1c3037"/>
+
+  <!-- Window controls -->
+  <circle cx="22" cy="20" r="6" fill="#fa806e"/>
+  <circle cx="42" cy="20" r="6" fill="#ffcb81"/>
+  <circle cx="62" cy="20" r="6" fill="#80d5c4"/>
+
+  <text x="425" y="25" text-anchor="middle"
+        class="muted">adarsh@workspace: ~</text>
+
+  <!-- Boot sequence -->
+  <text x="24" y="73" class="amber heading">
+    ARYAMAAN_OS v1.0
+  </text>
+
+  <text x="24" y="98" class="muted">
+    Initializing developer environment...
+  </text>
+
+  <text x="24" y="130" class="line l1">
+    [ OK ] Neural systems initialized
+  </text>
+
+  <text x="24" y="152" class="line l2">
+    [ OK ] Agent runtime loaded
+  </text>
+
+  <text x="24" y="174" class="line l3">
+    [ OK ] Developer environment ready
+  </text>
+
+  <text x="24" y="210" class="amber line l4">
+    adarsh@workspace:~$ whoami
+  </text>
+
+  <text x="24" y="236" class="white line l5">
+    Adarsh Aryamaan
+  </text>
+
+  <text x="24" y="258" class="white line l6">
+    Computer Science / AI &amp; Machine Learning
+  </text>
+
+  <text x="24" y="280" class="white line l7">
+    Focus: Autonomous agents &amp; intelligent systems
+  </text>
+
+  <g class="line l8">
+    <text x="24" y="318" class="amber">
+      adarsh@workspace:~$
+    </text>
+    <rect x="194" y="306" width="9" height="15"
+          fill="#80d5c4" class="cursor"/>
+  </g>
+
+</svg>
