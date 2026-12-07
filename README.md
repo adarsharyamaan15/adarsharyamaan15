@@ -62,6 +62,29 @@
 
 ---
 
+### > PROJECT_ARCHIVE
+
+<div align="center">
+
+<a href="https://github.com/adarsharyamaan15/AirInk">
+  <img src="https://raw.githubusercontent.com/adarsharyamaan15/AirInk/main/assets/cover.jpg" width="85%" alt="AirInk"/>
+</a>
+
+<br/>
+
+**001 / AIRINK**
+
+Real-time computer vision-powered air-writing interface.
+
+`Python` `OpenCV` `MediaPipe` `Qt`
+
+<a href="https://github.com/adarsharyamaan15/AirInk">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-192e2a?style=for-the-badge&logo=github&logoColor=efb786"/>
+</a>
+
+</div>
+
+---
 
 ### > CONTRIBUTIONS
 
