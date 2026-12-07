@@ -28,25 +28,15 @@
 
 ---
 
-### > who am i
 
-```yaml
-name: Adarsh Aryamaan
-education: Computer Science | AI & ML
-location: India
+### > SYSTEM.IDENTITY
 
-interests:
-  - Autonomous AI Agents
-  - Artificial Intelligence
-  - Intelligent Infrastructure
-  - Software Engineering
-  - Experimental Technology
+<div align="center">
 
-mission: Build technology that pushes boundaries.
-status: Always building.
-```
+<img src="./assets/terminal.svg" width="100%" alt="Developer Terminal"/>
 
----
+</div>
+
 
 ### > technology_stack
 
