@@ -38,7 +38,7 @@
 </div>
 
 
-### > technology_stack
+### > INVENTORY.EXE
 
 <div align="center">
 
@@ -52,7 +52,7 @@
 
 ---
 
-### > currently_exploring
+### > ACTIVE_MISSIONS
 
 - Autonomous agent architectures
 - Multi-agent orchestration
@@ -63,7 +63,7 @@
 ---
 
 
-### > contribution_arcade
+### > CONTRIBUTIONS
 
 <div align="center">
 
