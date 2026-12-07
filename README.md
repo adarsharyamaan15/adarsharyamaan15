@@ -1,16 +1,83 @@
-## Hi there 👋
 
-<!--
-**adarsharyamaan15/adarsharyamaan15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:267D8D,50:65B8AD,100:FFB86B&height=220&section=header&text=Adarsh%20Aryamaan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20the%20autonomous%20future&descAlignY=58&descSize=18"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/adarsharyamaan15">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=65B8AD&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Autonomous+Agents;Artificial+Intelligence+%26+Machine+Learning;Always+Experimenting.+Always+Building."/>
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/adarsh-aryamaan">
+<img src="https://img.shields.io/badge/LinkedIn-267D8D?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:adarsharyamaan15@gmail.com">
+<img src="https://img.shields.io/badge/Email-FFB86B?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
+### > whoami
+
+```yaml
+name: Adarsh Aryamaan
+education: Computer Science | AI & ML
+location: India
+
+interests:
+  - Autonomous AI Agents
+  - Artificial Intelligence
+  - Intelligent Infrastructure
+  - Software Engineering
+  - Experimental Technology
+
+mission: Build technology that pushes boundaries.
+status: Always building.
+```
+
+---
+
+### > technology_stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,html,css&perline=8"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode,aws,docker,linux&perline=8"/>
+
+</div>
+
+---
+
+### > currently_exploring
+
+- Autonomous agent architectures
+- Multi-agent orchestration
+- AI-powered automation
+- Machine learning systems
+- Open-source software
+
+---
+
+### > activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarsharyamaan15&bg_color=0d1117&color=65B8AD&line=FFB86B&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>BUILD. BREAK. LEARN. REPEAT.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:267D8D,50:65B8AD,100:FFB86B&height=120&section=footer"/>
+
+</div>
