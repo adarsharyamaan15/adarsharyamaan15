@@ -64,13 +64,19 @@ status: Always building.
 
 ---
 
-### > activity
+
+### > contribution_arcade
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarsharyamaan15&theme=github-dark&hide_border=true&area=true" alt="GitHub Activity Graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsharyamaan15/adarsharyamaan15/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adarsharyamaan15/adarsharyamaan15/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/adarsharyamaan15/adarsharyamaan15/output/pacman-contribution-graph.svg">
+</picture>
 
 </div>
+
 
 
 ---
