@@ -87,17 +87,6 @@ status: Always building.
 
 ---
 
-### > contribution_city
-
-<div align="center">
-
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution City"/>
-
-</div>
-
-
----
-
 <div align="center">
 
 <sub>BUILD. BREAK. LEARN. REPEAT.</sub>
