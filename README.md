@@ -20,7 +20,7 @@
 
 ---
 
-### > whoami
+### > who am i
 
 ```yaml
 name: Adarsh Aryamaan
@@ -68,9 +68,10 @@ status: Always building.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarsharyamaan15&bg_color=0d1117&color=65B8AD&line=FFB86B&point=ffffff&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarsharyamaan15&theme=github-dark&hide_border=true&area=true" alt="GitHub Activity Graph"/>
 
 </div>
+
 
 ---
 
