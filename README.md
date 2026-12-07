@@ -1,7 +1,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:267D8D,50:65B8AD,100:FFB86B&height=220&section=header&text=Adarsh%20Aryamaan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20the%20autonomous%20future&descAlignY=58&descSize=18"/>
+
+<img src="./banner.png" width="100%" alt="Retro AI Workspace"/>
+
+<h1 align="center">Adarsh Aryamaan</h1>
+
+<p align="center">
+  Building the autonomous future.
+</p>
+
 
 <a href="https://github.com/adarsharyamaan15">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=65B8AD&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Autonomous+Agents;Artificial+Intelligence+%26+Machine+Learning;Always+Experimenting.+Always+Building."/>
