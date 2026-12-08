@@ -1,7 +1,6 @@
 
 <div align="center">
 
-
 <img src="./banner.png" width="100%" alt="Retro AI Workspace"/>
 
 <h1 align="center">Adarsh Aryamaan</h1>
@@ -9,7 +8,6 @@
 <p align="center">
   Building the autonomous future.
 </p>
-
 
 <a href="https://github.com/adarsharyamaan15">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=65B8AD&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Autonomous+Agents;Artificial+Intelligence+%26+Machine+Learning;Always+Experimenting.+Always+Building."/>
@@ -28,7 +26,6 @@
 
 ---
 
-
 ### > SYSTEM.IDENTITY
 
 <div align="center">
@@ -36,7 +33,6 @@
 <img src="./assets/terminal.svg" width="100%" alt="Developer Terminal"/>
 
 </div>
-
 
 ### > INVENTORY.EXE
 
@@ -81,6 +77,35 @@ Real-time computer vision-powered air-writing interface.
 <a href="https://github.com/adarsharyamaan15/AirInk">
 <img src="https://img.shields.io/badge/EXPLORE_PROJECT-192e2a?style=for-the-badge&logo=github&logoColor=efb786"/>
 </a>
+
+<br/><br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/adarsharyamaan15/autonomous-clipping-bot">
+  <img src="https://raw.githubusercontent.com/adarsharyamaan15/autonomous-clipping-bot/main/banner.png" width="85%" alt="Clipping Studio"/>
+</a>
+
+<br/>
+
+**002 / CLIPPING STUDIO**
+
+Local-first AI video production workspace featuring intelligent clipping, original video generation, motion graphics and automated media processing.
+
+`Electron` `Next.js` `FFmpeg` `Claude` `Ollama` `MCP`
+
+<a href="https://github.com/adarsharyamaan15/autonomous-clipping-bot">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-192e2a?style=for-the-badge&logo=github&logoColor=efb786"/>
+</a>
+<a href="https://github.com/adarsharyamaan15/autonomous-clipping-bot/releases/latest">
+<img src="https://img.shields.io/badge/LATEST_RELEASE-267D8D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
 
 </div>
 
