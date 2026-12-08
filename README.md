@@ -111,6 +111,46 @@ Local-first AI video production workspace featuring intelligent clipping, origin
 
 ---
 
+<div align="center">
+
+<a href="https://github.com/adarsharyamaan15/ai-recruitment-dashboard">
+  <img src="https://raw.githubusercontent.com/adarsharyamaan15/ai-recruitment-dashboard/main/banner.png" width="85%" alt="AI Recruitment Dashboard"/>
+</a>
+
+<br/>
+
+**003 / AI RECRUITMENT DASHBOARD**
+
+An open-source, self-hostable AI recruitment and expert matchmaking platform developed independently over 13 months.
+
+Featuring hybrid intelligent matching, conversational AI screening interviews, structured expert vetting, remote job aggregation, three role-based dashboards and end-to-end engagement management.
+
+<br/>
+
+<img src="https://img.shields.io/badge/DEVELOPMENT-13_MONTHS-192e2a?style=flat-square"/>
+<img src="https://img.shields.io/badge/ORIGINAL_COMMITS-441-267D8D?style=flat-square"/>
+<img src="https://img.shields.io/badge/API_ROUTES-205-192e2a?style=flat-square"/>
+<img src="https://img.shields.io/badge/FINAL_EDITION-v1.0.0-65B8AD?style=flat-square"/>
+
+<br/><br/>
+
+`Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `OpenAI` `Razorpay`
+
+<br/>
+
+<a href="https://github.com/adarsharyamaan15/ai-recruitment-dashboard">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-192e2a?style=for-the-badge&logo=github&logoColor=efb786"/>
+</a>
+<a href="https://github.com/adarsharyamaan15/ai-recruitment-dashboard/releases/latest">
+<img src="https://img.shields.io/badge/FINAL_RELEASE-267D8D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</div>
+
+---
+
 ### > CONTRIBUTIONS
 
 <div align="center">
