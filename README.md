@@ -149,6 +149,50 @@ Featuring hybrid intelligent matching, conversational AI screening interviews, s
 
 </div>
 
+<div align="center">
+
+<a href="https://github.com/adarsharyamaan15/Continuum">
+  <img src="https://raw.githubusercontent.com/adarsharyamaan15/Continuum/main/assets/banner.jpg" width="85%" alt="Continuum — one conversation, continuous progress"/>
+</a>
+
+<br/>
+
+**004 / CONTINUUM**
+
+A local-first AI coding workspace for quota-aware agent orchestration, persistent project memory, verified checkpoints, and execution recovery.
+
+Built to preserve project context as work moves between eligible coding agents, with supervised execution and searchable local history.
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-EARLY_ALPHA-65B8AD?style=flat-square" alt="Early alpha"/>
+<img src="https://img.shields.io/badge/PLATFORM-macOS-267D8D?style=flat-square" alt="macOS first"/>
+<img src="https://img.shields.io/badge/LICENSE-MIT-EFB786?style=flat-square" alt="MIT license"/>
+
+<br/><br/>
+
+`Rust` `Tauri 2` `React` `TypeScript` `SQLite` `Codex`
+
+<br/>
+
+<a href="https://github.com/adarsharyamaan15/Continuum">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-192e2a?style=for-the-badge&logo=github&logoColor=efb786" alt="Explore Continuum"/>
+</a>
+<a href="https://github.com/adarsharyamaan15/Continuum/releases/tag/v0.1.0-alpha.1">
+<img src="https://img.shields.io/badge/ALPHA_RELEASE-267D8D?style=for-the-badge&logo=github&logoColor=white" alt="Continuum alpha release"/>
+</a>
+
+<br/><br/>
+
+<sub>Codex integration exercised in local live runs. Claude Code experimental and currently blocked; live cross-provider handoff verification pending.</sub>
+
+<br/><br/>
+
+</div>
+
+---
+
+
 ---
 
 ### > CONTRIBUTIONS
